@@ -1,5 +1,5 @@
 - 👋 Olá, eu sou Jefferson, nascido em 11/06/1996, casado com Julie, que é o amor da minha vida
-- 🌱 Estudante python
+- 🌱 Estudante python, JavaScript, HTML, CSS
 - 💻 Formação: técnico em informática, técnico em secretariado
 - 🏠 No momento moro em Varre-Sai/RJ
 ##
